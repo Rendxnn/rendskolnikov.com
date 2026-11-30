@@ -1,0 +1,5 @@
+<?xml-stylesheet type="text/css" href="style.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+    <circle cx="200" cy="80" r="20" class="stickman"/>
+    <line x1="200" y1="100" x2="200" y2="200" class="stickman"/>
+</svg>
